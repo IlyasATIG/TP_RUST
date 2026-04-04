@@ -1,0 +1,25 @@
+# --- RUST ---
+# Ignore les dossiers de compilation (très lourds) dans n'importe quel sous-dossier
+**/target/
+# Ignore les fichiers de lock spécifiques (optionnel, mais propre)
+**/*.rs.bk
+
+# --- RÉSEAU ---
+# Ignore les fichiers de capture Wireshark (trop gros pour GitHub)
+*.pcap
+*.pcapng
+*.cap
+
+# --- RÉSULTATS ---
+# Ignore les fichiers de sortie générés par ton programme
+# (pour éviter de polluer le dépôt avec tes tests)
+mes_resultats.json
+results.json
+*.csv
+
+# --- SYSTÈME ---
+# Fichiers cachés de Windows ou macOS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
